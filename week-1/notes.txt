@@ -1,0 +1,17 @@
+what is html?
+-> html is the structure or you can say the skeleton of the web page.
+
+what is css?
+-> css is for styling, for making things look good, just like our organs and muscles.
+
+in this code we use the basics of html and css to create a visual studio code clone.
+
+herein we used tags such as <div>, <span>, <img>, <input>, <br>, <script> and <link> (to link the css file with the html file.)
+
+we also use a few classes such as:
+1 .toplink - it gives color and padding to the header.
+2 .rang -  for"download" button.
+3 .rounded-box - as the name suggests it's used for the "rounded-box" on the left side of the image used.
+4 .lambai - used for the image. 
+5 .first - for the "search" button.
+6 .dist - for all the text used on the left side of the image.

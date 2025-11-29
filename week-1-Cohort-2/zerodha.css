@@ -1,0 +1,14 @@
+.navi
+{
+    color: grey;
+    cursor: pointer;
+    padding-left: 100px;
+    font-size: 15px;
+}
+
+.khachhar{
+    display: flex;
+    background-color: white;
+    width: 50vw;
+    overflow: hidden;
+}
