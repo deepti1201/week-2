@@ -1,0 +1,6 @@
+in this code we again use the same basics of html and css to make a zerodha clone.
+
+classes use here are:
+1 .navi - for header.
+2 .khikhikhi - for the div used for navi.
+3. ghochu - for image.

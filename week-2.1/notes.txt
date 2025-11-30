@@ -1,0 +1,8 @@
+what is javasript?
+-> JavaScript is the language that makes websites interactive and able to respond to user actions.
+
+in this code we just learn the basics of javasript through some small codes such as:
+1 reading text from one file.
+2 reading text from two file.
+3 sum from 1 to n numbers.
+4 sum of two numbers.
